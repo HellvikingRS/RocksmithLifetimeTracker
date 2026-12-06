@@ -40,6 +40,14 @@ Rediscover years of playing history, track your performance in real time, compet
 
 **No accounts. No subscriptions. No ads.**
 
+## Source Code
+
+RLT's source code is publicly available for inspection and community feedback.
+
+The current source release is under review. Historical import requires separately supplied decryption keys, and third-party licensing is still being reviewed. The published installer has not yet been independently verified against the public source code.
+
+Community contributions, code reviews and security feedback are welcome.
+
 ## RLT in action
 
 Real-time statistics, live performance tracking and customizable overlays — all while you play.
