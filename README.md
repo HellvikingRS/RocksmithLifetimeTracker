@@ -1,4 +1,5 @@
 
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/6334d2c2-9fda-4c96-9950-9800e156450e" width="280" alt="RLT Logo">
 </p>
@@ -39,6 +40,13 @@ Rediscover years of playing history, track your performance in real time, compet
 
 **No accounts. No subscriptions. No ads.**
 
+## RLT in action
+
+Real-time statistics, live performance tracking and customizable overlays — all while you play.
+
+<img width="2048" height="1151" alt="last ned (2)" src="https://github.com/user-attachments/assets/d879cfd4-afed-4b67-aef2-15b2a98d072b" />
+
+
 ## Features
 
 | Feature | Description |
@@ -53,6 +61,13 @@ Rediscover years of playing history, track your performance in real time, compet
 | **Widget Studio** | Design and customize your own streaming overlays. |
 | **Shred Meter** | Measure your live and peak notes per second. |
 | **Automatic Updates** | Stay up to date directly through the application. |
+
+## Build your legacy
+
+Rediscover years of Rocksmith history, unlock 60 achievements and progress through 40 lifetime ranks on your journey to one billion notes.
+
+<img width="2048" height="1101" alt="last ned" src="https://github.com/user-attachments/assets/63461a61-d8ba-4b86-a7f7-4b7b27bd99a1" />
+
 
 ## Built for players. Designed for streamers.
 
@@ -70,6 +85,15 @@ RLT includes customizable browser-source widgets for OBS Studio and Streamlabs.
 
 Customize colors, layouts, backgrounds, opacity and individual widget elements through Widget Studio.
 
+### Make your stream your own
+
+Create personalized streaming overlays with customizable layouts, colors, performance visualizations and animated alerts.
+
+Compatible with OBS Studio and Streamlabs.
+
+<img width="2048" height="1102" alt="last ned (1)" src="https://github.com/user-attachments/assets/ecdbca9b-a5a7-4753-9719-25a7a29b0c8f" />
+
+
 ## Installation
 
 1. Download the latest installer from the Releases page.
@@ -79,8 +103,6 @@ Customize colors, layouts, backgrounds, opacity and individual widget elements t
 5. Launch Rocksmith 2014 and start playing.
 
 RockSniffer integration is included in the installer.
-
-No separate Python installation is required.
 
 ## Requirements
 
