@@ -50,7 +50,7 @@ Community contributions, code reviews and security feedback are welcome.
 
 ## RLT in action
 
-Real-time statistics, live performance tracking and customizable overlays — all while you play.
+Real-time statistics, live performance tracking and customizable overlays, all while you play.
 
 <img width="2048" height="1151" alt="last ned (2)" src="https://github.com/user-attachments/assets/d879cfd4-afed-4b67-aef2-15b2a98d072b" />
 
