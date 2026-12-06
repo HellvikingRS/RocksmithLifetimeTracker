@@ -141,3 +141,8 @@ Rocksmith Lifetime Tracker is an independent community project and is not affili
 <p align="center">
   <b>Every note counts.</b>
 </p>
+
+
+- [Frequently Asked Questions](FAQ.md)
+- [Beta Testing Guide](BETA_TEST.md)
+- [Report a Bug or Suggest a Feature](https://github.com/HellvikingRS/RocksmithLifetimeTracker/issues/new/choose)
