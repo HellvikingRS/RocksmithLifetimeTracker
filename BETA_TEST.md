@@ -1,14 +1,60 @@
-# External beta acceptance checklist
-Use a separate Windows account or VM for clean installation; never delete your main data.
 
-- Clean Windows 10/11 x64 without Python: install, launch, start from zero, track a song.
-- Import a small and large CDLC library; cancel setup, retry failed import, select identical profile copies.
-- Upgrade from 0.11.0 via signed OTA; compare lifetime, ranks, achievements and saved overlays before/after.
-- Test external and managed RockSniffer, disable/enable, disconnect/reconnect, pause/resume and song restart.
-- Test desktop close/reopen, browser fallback, clipboard, backup download and multiple monitors.
-- OBS: test each widget, transparent backgrounds, saved layouts and alert transitions; run several sources simultaneously.
-- Measure CPU/RAM in Task Manager at idle, during songs, with multiple OBS sources, and after two hours. Record hardware and library size; check database and log growth.
-- Verify backups and restore in an isolated account. Test uninstall/reinstall preserving data.
-- Report version, Windows version, reproduction steps, expected/actual behavior and reviewed support report. Do not send profiles or raw logs without reviewing private information.
+# Rocksmith Lifetime Tracker - Beta Testing
 
-Release gates: successful clean install, OTA, OBS, long-session tracking, backup/restore, dependency/license audit and external feedback. No production readiness claim until these pass.
+Thank you for helping test Rocksmith Lifetime Tracker!
+
+The goal of this beta is to identify bugs, improve usability and ensure RLT works reliably across different systems and Rocksmith libraries.
+
+## Getting Started
+
+1. Download the latest installer from GitHub Releases.
+2. Install and launch RLT.
+3. Import your Rocksmith history or start from zero.
+4. Launch Rocksmith 2014.
+5. Play normally and explore the application.
+
+## What to Test
+
+- Installation and initial setup
+- Historical statistics import
+- Live note tracking
+- Pausing and restarting songs
+- Personal records
+- Performance Fingerprint
+- Ghost Mode
+- Achievements and lifetime ranks
+- Widget Studio
+- OBS or Streamlabs integration
+- Automatic updates
+- Long playing sessions
+
+You do not need to test every feature. Simply using RLT during your normal Rocksmith sessions is valuable.
+
+## Reporting Issues
+
+Please use the GitHub Issues section.
+
+Include:
+- RLT version
+- Windows version
+- Description of the problem
+- Steps to reproduce it
+- Screenshots, if relevant
+
+Please remove sensitive personal information before uploading diagnostic information or screenshots.
+
+## Providing Feedback
+
+Use the Beta Feedback template to share your overall experience.
+
+Both positive and negative feedback are welcome.
+
+## Known Limitations
+
+- Historical note counts are estimates.
+- Detailed personal records require tracked performances.
+- Ghost Mode requires previously recorded performance data.
+- Some custom song arrangements may contain incompatible metadata.
+- RLT is currently in beta.
+
+Thank you for being part of the development of RLT!
