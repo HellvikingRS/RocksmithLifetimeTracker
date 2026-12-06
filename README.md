@@ -136,6 +136,8 @@ RLT uses RockSniffer for real-time Rocksmith integration.
 
 Rocksmith Lifetime Tracker is an independent community project and is not affiliated with Ubisoft.
 
+[Third-Party Software and Acknowledgements](THIRD_PARTY_LICENSES.md)
+
 ---
 
 <p align="center">
