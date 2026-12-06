@@ -1,0 +1,2 @@
+# Licensing
+Original RLT code: GNU General Public License version 3 only (see LICENSE), subject to the project owner's rights. Third-party software and assets retain their respective licenses; see COMPLIANCE_REVIEW.md. This license does not grant rights to Rocksmith, Ubisoft assets or third-party software. The public source candidate differs from the existing binary; see SOURCE_REVIEW.md. Do not claim complete corresponding source for that binary until the differences and rights are resolved.

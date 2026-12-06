@@ -1,0 +1,4 @@
+pyinstaller==6.11.1
+cryptography==44.0.1
+
+pywebview==5.4
