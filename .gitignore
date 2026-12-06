@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.buildenv/
+
+# Build artifacts
+build/
+dist/
+output/
+*.spec
+*.exe
+*.msi
+
+# Local application data
+/data/
+/cache/
+/backups/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*_PRFLDB
+
+# Private keys and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*private*key*
+*signing*key*
+/secrets/
+
+# Development environment
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Generated inventories
+distribution-inventory.json
+installer-dependency-inventory.json
+installer-compiler-version.json
