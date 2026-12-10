@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <sub>No accounts. No subscriptions. No ads.</sub>
+  <sub></sub>
 </p>
 
 ---
